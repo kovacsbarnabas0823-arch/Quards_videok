@@ -1,0 +1,263 @@
+{
+  "reel_id": "decoy_coffee_effect",
+  "voice": "hu-HU-NoemiNeural",
+  "source_text": "Két méret között a vendégek többsége az olcsóbbat kéri. De mi történik, ha beteszel egy harmadik, középső opciót? A viselkedés-gazdaságtanban ezt hívják csali-hatásnak: a két drágább ár közti apró különbség hirtelen kihagyhatatlan ajánlattá teszi a nagyobbat. Egy jól felépített itallap és egy okos törzsvendég-lépcső nyomulás nélkül emeli az átlagos blokkot. QUARDS.",
+  "audio_duration": 27.96,
+  "words": [
+    {
+      "word": "Két",
+      "start": 0.1,
+      "end": 0.386
+    },
+    {
+      "word": "méret",
+      "start": 0.386,
+      "end": 0.863
+    },
+    {
+      "word": "között",
+      "start": 0.863,
+      "end": 1.435
+    },
+    {
+      "word": "a",
+      "start": 1.435,
+      "end": 1.531
+    },
+    {
+      "word": "vendégek",
+      "start": 1.531,
+      "end": 2.294
+    },
+    {
+      "word": "többsége",
+      "start": 2.294,
+      "end": 3.056
+    },
+    {
+      "word": "az",
+      "start": 3.056,
+      "end": 3.247
+    },
+    {
+      "word": "olcsóbbat",
+      "start": 3.247,
+      "end": 4.106
+    },
+    {
+      "word": "kéri.",
+      "start": 4.106,
+      "end": 4.487
+    },
+    {
+      "word": "De",
+      "start": 4.437,
+      "end": 4.668
+    },
+    {
+      "word": "mi",
+      "start": 4.668,
+      "end": 4.9
+    },
+    {
+      "word": "történik,",
+      "start": 4.9,
+      "end": 5.825
+    },
+    {
+      "word": "ha",
+      "start": 5.825,
+      "end": 6.056
+    },
+    {
+      "word": "beteszel",
+      "start": 6.056,
+      "end": 6.981
+    },
+    {
+      "word": "egy",
+      "start": 6.981,
+      "end": 7.328
+    },
+    {
+      "word": "harmadik,",
+      "start": 7.328,
+      "end": 8.253
+    },
+    {
+      "word": "középső",
+      "start": 8.253,
+      "end": 9.062
+    },
+    {
+      "word": "opciót?",
+      "start": 9.062,
+      "end": 9.756
+    },
+    {
+      "word": "A",
+      "start": 9.756,
+      "end": 9.835
+    },
+    {
+      "word": "viselkedés-gazdaságtanban",
+      "start": 9.835,
+      "end": 11.731
+    },
+    {
+      "word": "ezt",
+      "start": 11.731,
+      "end": 11.968
+    },
+    {
+      "word": "hívják",
+      "start": 11.968,
+      "end": 12.442
+    },
+    {
+      "word": "csali-hatásnak:",
+      "start": 12.442,
+      "end": 13.469
+    },
+    {
+      "word": "a",
+      "start": 13.469,
+      "end": 13.548
+    },
+    {
+      "word": "két",
+      "start": 13.548,
+      "end": 13.785
+    },
+    {
+      "word": "drágább",
+      "start": 13.785,
+      "end": 14.338
+    },
+    {
+      "word": "ár",
+      "start": 14.338,
+      "end": 14.496
+    },
+    {
+      "word": "közti",
+      "start": 14.496,
+      "end": 14.891
+    },
+    {
+      "word": "apró",
+      "start": 14.891,
+      "end": 15.207
+    },
+    {
+      "word": "különbség",
+      "start": 15.207,
+      "end": 15.918
+    },
+    {
+      "word": "hirtelen",
+      "start": 15.918,
+      "end": 16.55
+    },
+    {
+      "word": "kihagyhatatlan",
+      "start": 16.55,
+      "end": 17.656
+    },
+    {
+      "word": "ajánlattá",
+      "start": 17.656,
+      "end": 18.367
+    },
+    {
+      "word": "teszi",
+      "start": 18.367,
+      "end": 18.762
+    },
+    {
+      "word": "a",
+      "start": 18.762,
+      "end": 18.841
+    },
+    {
+      "word": "nagyobbat.",
+      "start": 18.841,
+      "end": 19.552
+    },
+    {
+      "word": "Egy",
+      "start": 19.552,
+      "end": 19.797
+    },
+    {
+      "word": "jól",
+      "start": 19.797,
+      "end": 20.041
+    },
+    {
+      "word": "felépített",
+      "start": 20.041,
+      "end": 20.857
+    },
+    {
+      "word": "itallap",
+      "start": 20.857,
+      "end": 21.428
+    },
+    {
+      "word": "és",
+      "start": 21.428,
+      "end": 21.591
+    },
+    {
+      "word": "egy",
+      "start": 21.591,
+      "end": 21.835
+    },
+    {
+      "word": "okos",
+      "start": 21.835,
+      "end": 22.162
+    },
+    {
+      "word": "törzsvendég-lépcső",
+      "start": 22.162,
+      "end": 23.548
+    },
+    {
+      "word": "nyomulás",
+      "start": 23.548,
+      "end": 24.2
+    },
+    {
+      "word": "nélkül",
+      "start": 24.2,
+      "end": 24.689
+    },
+    {
+      "word": "emeli",
+      "start": 24.689,
+      "end": 25.097
+    },
+    {
+      "word": "az",
+      "start": 25.097,
+      "end": 25.26
+    },
+    {
+      "word": "átlagos",
+      "start": 25.26,
+      "end": 25.831
+    },
+    {
+      "word": "blokkot.",
+      "start": 25.831,
+      "end": 26.402
+    },
+    {
+      "word": "QUARDS.",
+      "start": 26.402,
+      "end": 27.958
+    }
+  ]
+}

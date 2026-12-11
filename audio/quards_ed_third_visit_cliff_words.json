@@ -1,0 +1,243 @@
+{
+  "reel_id": "third_visit_cliff",
+  "voice": "hu-HU-NoemiNeural",
+  "audio_duration": 24.76,
+  "words": [
+    {
+      "word": "Nem",
+      "start": 0.1,
+      "end": 0.384
+    },
+    {
+      "word": "az",
+      "start": 0.384,
+      "end": 0.573
+    },
+    {
+      "word": "első",
+      "start": 0.573,
+      "end": 0.951
+    },
+    {
+      "word": "kávénál",
+      "start": 0.951,
+      "end": 1.613
+    },
+    {
+      "word": "dől",
+      "start": 1.613,
+      "end": 1.896
+    },
+    {
+      "word": "el,",
+      "start": 1.896,
+      "end": 2.085
+    },
+    {
+      "word": "hogy",
+      "start": 2.085,
+      "end": 2.464
+    },
+    {
+      "word": "valakiből",
+      "start": 2.464,
+      "end": 3.315
+    },
+    {
+      "word": "törzsvendég",
+      "start": 3.315,
+      "end": 4.355
+    },
+    {
+      "word": "lesz-e.",
+      "start": 4.355,
+      "end": 4.827
+    },
+    {
+      "word": "Hanem",
+      "start": 4.827,
+      "end": 5.3
+    },
+    {
+      "word": "pontosan",
+      "start": 5.3,
+      "end": 6.056
+    },
+    {
+      "word": "a",
+      "start": 6.056,
+      "end": 6.151
+    },
+    {
+      "word": "harmadiknál.",
+      "start": 6.151,
+      "end": 7.191
+    },
+    {
+      "word": "Az",
+      "start": 7.141,
+      "end": 7.335
+    },
+    {
+      "word": "első",
+      "start": 7.335,
+      "end": 7.724
+    },
+    {
+      "word": "látogatás",
+      "start": 7.724,
+      "end": 8.598
+    },
+    {
+      "word": "után",
+      "start": 8.598,
+      "end": 8.986
+    },
+    {
+      "word": "alig",
+      "start": 8.986,
+      "end": 9.374
+    },
+    {
+      "word": "huszonhét",
+      "start": 9.374,
+      "end": 10.248
+    },
+    {
+      "word": "százalék",
+      "start": 10.248,
+      "end": 11.025
+    },
+    {
+      "word": "tér",
+      "start": 11.025,
+      "end": 11.316
+    },
+    {
+      "word": "vissza.",
+      "start": 11.316,
+      "end": 11.899
+    },
+    {
+      "word": "Aki",
+      "start": 11.899,
+      "end": 12.166
+    },
+    {
+      "word": "viszont",
+      "start": 12.166,
+      "end": 12.79
+    },
+    {
+      "word": "eljut",
+      "start": 12.79,
+      "end": 13.235
+    },
+    {
+      "word": "a",
+      "start": 13.235,
+      "end": 13.324
+    },
+    {
+      "word": "harmadikig,",
+      "start": 13.324,
+      "end": 14.215
+    },
+    {
+      "word": "közel",
+      "start": 14.215,
+      "end": 14.66
+    },
+    {
+      "word": "hetven",
+      "start": 14.66,
+      "end": 15.195
+    },
+    {
+      "word": "százalék",
+      "start": 15.195,
+      "end": 15.908
+    },
+    {
+      "word": "eséllyel",
+      "start": 15.908,
+      "end": 16.62
+    },
+    {
+      "word": "odaszokik.",
+      "start": 16.62,
+      "end": 17.422
+    },
+    {
+      "word": "Ne",
+      "start": 17.422,
+      "end": 17.6
+    },
+    {
+      "word": "csak",
+      "start": 17.6,
+      "end": 17.955
+    },
+    {
+      "word": "a",
+      "start": 17.955,
+      "end": 18.044
+    },
+    {
+      "word": "tizedik",
+      "start": 18.044,
+      "end": 18.666
+    },
+    {
+      "word": "pecsétet",
+      "start": 18.666,
+      "end": 19.378
+    },
+    {
+      "word": "jutalmazd",
+      "start": 19.378,
+      "end": 20.178
+    },
+    {
+      "word": "—",
+      "start": 20.178,
+      "end": 20.267
+    },
+    {
+      "word": "adj",
+      "start": 20.267,
+      "end": 20.533
+    },
+    {
+      "word": "apró",
+      "start": 20.533,
+      "end": 20.889
+    },
+    {
+      "word": "meglepetést",
+      "start": 20.889,
+      "end": 21.867
+    },
+    {
+      "word": "már",
+      "start": 21.867,
+      "end": 22.133
+    },
+    {
+      "word": "a",
+      "start": 22.133,
+      "end": 22.222
+    },
+    {
+      "word": "harmadiknál.",
+      "start": 22.222,
+      "end": 23.2
+    },
+    {
+      "word": "QUARDS.",
+      "start": 23.2,
+      "end": 24.756
+    }
+  ],
+  "source_text": "Nem az első kávénál dől el, hogy valakiből törzsvendég lesz-e. Hanem pontosan a harmadiknál. Az első látogatás után alig huszonhét százalék tér vissza. Aki viszont eljut a harmadikig, közel hetven százalék eséllyel odaszokik. Ne csak a tizedik pecsétet jutalmazd — adj apró meglepetést már a harmadiknál. QUARDS."
+}

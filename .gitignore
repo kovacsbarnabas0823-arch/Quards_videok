@@ -1,0 +1,8 @@
+# GitHub rejects single files > 100 MB (bin/ffmpeg.exe is 100.5 MB).
+# START_QUARDS_STUDIO.bat automatically installs imageio-ffmpeg on first run after git clone!
+bin/ffmpeg.exe
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

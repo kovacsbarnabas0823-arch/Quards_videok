@@ -1,0 +1,262 @@
+{
+  "reel_id": "card_left_home",
+  "voice": "hu-HU-NoemiNeural",
+  "audio_duration": 27.31,
+  "words": [
+    {
+      "word": "Már",
+      "start": 0.1,
+      "end": 0.38
+    },
+    {
+      "word": "csak",
+      "start": 0.38,
+      "end": 0.754
+    },
+    {
+      "word": "egy",
+      "start": 0.754,
+      "end": 1.034
+    },
+    {
+      "word": "pecsét",
+      "start": 1.034,
+      "end": 1.595
+    },
+    {
+      "word": "kellett",
+      "start": 1.595,
+      "end": 2.249
+    },
+    {
+      "word": "volna",
+      "start": 2.249,
+      "end": 2.716
+    },
+    {
+      "word": "az",
+      "start": 2.716,
+      "end": 2.903
+    },
+    {
+      "word": "ingyen",
+      "start": 2.903,
+      "end": 3.463
+    },
+    {
+      "word": "kávéhoz.",
+      "start": 3.463,
+      "end": 4.117
+    },
+    {
+      "word": "A",
+      "start": 4.067,
+      "end": 4.178
+    },
+    {
+      "word": "kártya",
+      "start": 4.178,
+      "end": 4.846
+    },
+    {
+      "word": "persze",
+      "start": 4.846,
+      "end": 5.513
+    },
+    {
+      "word": "otthon",
+      "start": 5.513,
+      "end": 6.181
+    },
+    {
+      "word": "maradt.",
+      "start": 6.181,
+      "end": 6.848
+    },
+    {
+      "word": "A",
+      "start": 6.848,
+      "end": 6.938
+    },
+    {
+      "word": "jó",
+      "start": 6.938,
+      "end": 7.117
+    },
+    {
+      "word": "hűségprogram",
+      "start": 7.117,
+      "end": 8.194
+    },
+    {
+      "word": "nem",
+      "start": 8.194,
+      "end": 8.463
+    },
+    {
+      "word": "a",
+      "start": 8.463,
+      "end": 8.552
+    },
+    {
+      "word": "kedvezmény",
+      "start": 8.552,
+      "end": 9.449
+    },
+    {
+      "word": "mértékén",
+      "start": 9.449,
+      "end": 10.167
+    },
+    {
+      "word": "múlik,",
+      "start": 10.167,
+      "end": 10.616
+    },
+    {
+      "word": "hanem",
+      "start": 10.616,
+      "end": 11.064
+    },
+    {
+      "word": "azon,",
+      "start": 11.064,
+      "end": 11.423
+    },
+    {
+      "word": "hogy",
+      "start": 11.423,
+      "end": 11.782
+    },
+    {
+      "word": "ott",
+      "start": 11.782,
+      "end": 12.051
+    },
+    {
+      "word": "van-e",
+      "start": 12.051,
+      "end": 12.41
+    },
+    {
+      "word": "a",
+      "start": 12.41,
+      "end": 12.5
+    },
+    {
+      "word": "vendégnél",
+      "start": 12.5,
+      "end": 13.307
+    },
+    {
+      "word": "a",
+      "start": 13.307,
+      "end": 13.397
+    },
+    {
+      "word": "fizetés",
+      "start": 13.397,
+      "end": 14.025
+    },
+    {
+      "word": "pillanatában.",
+      "start": 14.025,
+      "end": 15.101
+    },
+    {
+      "word": "A",
+      "start": 15.101,
+      "end": 15.226
+    },
+    {
+      "word": "papírkártya",
+      "start": 15.226,
+      "end": 16.607
+    },
+    {
+      "word": "a",
+      "start": 16.607,
+      "end": 16.732
+    },
+    {
+      "word": "fiókban",
+      "start": 16.732,
+      "end": 17.611
+    },
+    {
+      "word": "végzi.",
+      "start": 17.611,
+      "end": 18.238
+    },
+    {
+      "word": "A",
+      "start": 18.238,
+      "end": 18.349
+    },
+    {
+      "word": "telefon",
+      "start": 18.349,
+      "end": 19.129
+    },
+    {
+      "word": "viszont",
+      "start": 19.129,
+      "end": 19.909
+    },
+    {
+      "word": "mindig",
+      "start": 19.909,
+      "end": 20.577
+    },
+    {
+      "word": "kéznél",
+      "start": 20.577,
+      "end": 21.246
+    },
+    {
+      "word": "van.",
+      "start": 21.246,
+      "end": 21.58
+    },
+    {
+      "word": "QUARDS.",
+      "start": 21.58,
+      "end": 23.136
+    },
+    {
+      "word": "Két",
+      "start": 23.136,
+      "end": 23.474
+    },
+    {
+      "word": "másodperc,",
+      "start": 23.474,
+      "end": 24.489
+    },
+    {
+      "word": "és",
+      "start": 24.489,
+      "end": 24.714
+    },
+    {
+      "word": "a",
+      "start": 24.714,
+      "end": 24.827
+    },
+    {
+      "word": "bankkártyája",
+      "start": 24.827,
+      "end": 26.18
+    },
+    {
+      "word": "mellett",
+      "start": 26.18,
+      "end": 26.969
+    },
+    {
+      "word": "van.",
+      "start": 26.969,
+      "end": 27.307
+    }
+  ]
+}

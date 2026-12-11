@@ -1,0 +1,238 @@
+{
+  "reel_id": "paper_graveyard",
+  "voice": "hu-HU-NoemiNeural",
+  "audio_duration": 22.75,
+  "words": [
+    {
+      "word": "Kinyomtatsz",
+      "start": 0.1,
+      "end": 1.197
+    },
+    {
+      "word": "ezer",
+      "start": 1.197,
+      "end": 1.596
+    },
+    {
+      "word": "papír",
+      "start": 1.596,
+      "end": 2.095
+    },
+    {
+      "word": "pecsétgyűjtő",
+      "start": 2.095,
+      "end": 3.292
+    },
+    {
+      "word": "kártyát.",
+      "start": 3.292,
+      "end": 3.99
+    },
+    {
+      "word": "A",
+      "start": 3.94,
+      "end": 4.03
+    },
+    {
+      "word": "fele",
+      "start": 4.03,
+      "end": 4.391
+    },
+    {
+      "word": "otthon",
+      "start": 4.391,
+      "end": 4.933
+    },
+    {
+      "word": "marad",
+      "start": 4.933,
+      "end": 5.384
+    },
+    {
+      "word": "egy",
+      "start": 5.384,
+      "end": 5.655
+    },
+    {
+      "word": "másik",
+      "start": 5.655,
+      "end": 6.107
+    },
+    {
+      "word": "kabátban",
+      "start": 6.107,
+      "end": 6.829
+    },
+    {
+      "word": "vagy",
+      "start": 6.829,
+      "end": 7.19
+    },
+    {
+      "word": "a",
+      "start": 7.19,
+      "end": 7.28
+    },
+    {
+      "word": "konyhai",
+      "start": 7.28,
+      "end": 7.912
+    },
+    {
+      "word": "fiókban.",
+      "start": 7.912,
+      "end": 8.544
+    },
+    {
+      "word": "Egy",
+      "start": 8.544,
+      "end": 8.887
+    },
+    {
+      "word": "része",
+      "start": 8.887,
+      "end": 9.458
+    },
+    {
+      "word": "elázik",
+      "start": 9.458,
+      "end": 10.144
+    },
+    {
+      "word": "vagy",
+      "start": 10.144,
+      "end": 10.602
+    },
+    {
+      "word": "elveszik.",
+      "start": 10.602,
+      "end": 11.516
+    },
+    {
+      "word": "Végül",
+      "start": 11.516,
+      "end": 11.963
+    },
+    {
+      "word": "csak",
+      "start": 11.963,
+      "end": 12.321
+    },
+    {
+      "word": "a",
+      "start": 12.321,
+      "end": 12.411
+    },
+    {
+      "word": "töredékük",
+      "start": 12.411,
+      "end": 13.216
+    },
+    {
+      "word": "ér",
+      "start": 13.216,
+      "end": 13.395
+    },
+    {
+      "word": "el",
+      "start": 13.395,
+      "end": 13.574
+    },
+    {
+      "word": "a",
+      "start": 13.574,
+      "end": 13.663
+    },
+    {
+      "word": "jutalomig",
+      "start": 13.663,
+      "end": 14.469
+    },
+    {
+      "word": "—",
+      "start": 14.469,
+      "end": 14.558
+    },
+    {
+      "word": "te",
+      "start": 14.558,
+      "end": 14.737
+    },
+    {
+      "word": "pedig",
+      "start": 14.737,
+      "end": 15.185
+    },
+    {
+      "word": "nem",
+      "start": 15.185,
+      "end": 15.453
+    },
+    {
+      "word": "látod,",
+      "start": 15.453,
+      "end": 15.9
+    },
+    {
+      "word": "kik",
+      "start": 15.9,
+      "end": 16.169
+    },
+    {
+      "word": "a",
+      "start": 16.169,
+      "end": 16.258
+    },
+    {
+      "word": "legjobb",
+      "start": 16.258,
+      "end": 16.885
+    },
+    {
+      "word": "vendégeid.",
+      "start": 16.885,
+      "end": 17.69
+    },
+    {
+      "word": "A",
+      "start": 17.69,
+      "end": 17.793
+    },
+    {
+      "word": "telefon",
+      "start": 17.793,
+      "end": 18.515
+    },
+    {
+      "word": "viszont",
+      "start": 18.515,
+      "end": 19.237
+    },
+    {
+      "word": "mindig",
+      "start": 19.237,
+      "end": 19.856
+    },
+    {
+      "word": "a",
+      "start": 19.856,
+      "end": 19.959
+    },
+    {
+      "word": "vendégnél",
+      "start": 19.959,
+      "end": 20.888
+    },
+    {
+      "word": "van.",
+      "start": 20.888,
+      "end": 21.197
+    },
+    {
+      "word": "QUARDS.",
+      "start": 21.197,
+      "end": 22.754
+    }
+  ],
+  "source_text": "Kinyomtatsz ezer papír pecsétgyűjtő kártyát. A fele otthon marad egy másik kabátban vagy a konyhai fiókban. Egy része elázik vagy elveszik. Végül csak a töredékük ér el a jutalomig — te pedig nem látod, kik a legjobb vendégeid. A telefon viszont mindig a vendégnél van. QUARDS."
+}

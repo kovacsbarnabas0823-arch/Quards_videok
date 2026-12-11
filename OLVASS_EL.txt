@@ -1,0 +1,26 @@
+QUARDS Cinema Studio 8.0 — Önálló Munkakörnyezet
+================================================
+
+1. INDÍTÁS (1 KATTINTÁS)
+------------------------
+Dupla kattintás a `START_QUARDS_STUDIO.bat` fájlra!
+A szerver automatikusan elindul és megnyitja a böngészőben a QUARDS Stúdiót:
+  - Videó Stúdió:  http://localhost:3000/engine/quards_studio.html
+  - Tartalom Hub:  http://localhost:3000/engine/hub.html
+
+(Csak Python 3 szükséges a gépen — az FFmpeg beépítve megtalálható a `bin\ffmpeg.exe` mappában, semmilyen csomagot nem kell telepíteni!)
+
+2. MIT TALÁLSZ BENNE?
+---------------------
+- 19 kész, animált QUARDS vendéglátós Reel (9:16 Reels/TikTok, 4:5 Feed, 1:1 LinkedIn).
+- Az #1-es videón (`Az üres szék szelleme`) a szinkronizált narráció alapértelmezettként betöltve.
+- `Egyedi Ügyfél-Márka` panel: 30 mp alatt átírhatod a kávézó/étterem nevét, logóját, színét és jutalmát B2B demóhoz.
+- `Hangtervező & Saját SFX` panel: 3 esztétikus foley hangcsomag + bármelyik hangeffekt cserélhető saját `.mp3`/`.wav` fájlra (vagy bemásolható az `assets\sfx\quards\` mappába).
+- `Narráció késleltetés` csúszka: saját hang / ElevenLabs MP3 feltöltése és késleltetett indítása a hook után.
+- `🔴 Export MP4`: telefon- és Instagram-kompatibilis Full HD 1080×1920 H.264 + 48kHz sztereó AAC `.mp4` mentése (~20 mp).
+
+3. HOL MENTŐDNEK A KÉSZ VIDEÓK?
+-------------------------------
+A böngésző letöltései mellett automatikusan ide is mentődnek:
+  output\mp4_exports\
+(3 előre lerenderelt mintavideó már bent is van ebben a mappában!)

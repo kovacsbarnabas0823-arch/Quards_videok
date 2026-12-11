@@ -1,0 +1,213 @@
+{
+  "reel_id": "coffee_math_shock",
+  "voice": "hu-HU-NoemiNeural",
+  "audio_duration": 25.61,
+  "words": [
+    {
+      "word": "Egy",
+      "start": 0.1,
+      "end": 0.433
+    },
+    {
+      "word": "elmaradt",
+      "start": 0.433,
+      "end": 1.322
+    },
+    {
+      "word": "kávé",
+      "start": 1.322,
+      "end": 1.766
+    },
+    {
+      "word": "ezerötszáz",
+      "start": 1.766,
+      "end": 2.877
+    },
+    {
+      "word": "forint.",
+      "start": 2.877,
+      "end": 3.543
+    },
+    {
+      "word": "Tényleg",
+      "start": 3.493,
+      "end": 4.252
+    },
+    {
+      "word": "csak",
+      "start": 4.252,
+      "end": 4.686
+    },
+    {
+      "word": "ennyit",
+      "start": 4.686,
+      "end": 5.336
+    },
+    {
+      "word": "veszítesz?",
+      "start": 5.336,
+      "end": 6.312
+    },
+    {
+      "word": "Számoljunk",
+      "start": 6.312,
+      "end": 7.177
+    },
+    {
+      "word": "teljesen",
+      "start": 7.177,
+      "end": 7.869
+    },
+    {
+      "word": "józanul:",
+      "start": 7.869,
+      "end": 8.475
+    },
+    {
+      "word": "heti",
+      "start": 8.475,
+      "end": 8.821
+    },
+    {
+      "word": "két",
+      "start": 8.821,
+      "end": 9.08
+    },
+    {
+      "word": "látogatás",
+      "start": 9.08,
+      "end": 9.859
+    },
+    {
+      "word": "egyetlen",
+      "start": 9.859,
+      "end": 10.551
+    },
+    {
+      "word": "év",
+      "start": 10.551,
+      "end": 10.724
+    },
+    {
+      "word": "alatt",
+      "start": 10.724,
+      "end": 11.157
+    },
+    {
+      "word": "százötvenhatezer",
+      "start": 11.157,
+      "end": 12.541
+    },
+    {
+      "word": "forint.",
+      "start": 12.541,
+      "end": 13.06
+    },
+    {
+      "word": "Ha",
+      "start": 13.06,
+      "end": 13.235
+    },
+    {
+      "word": "idén",
+      "start": 13.235,
+      "end": 13.586
+    },
+    {
+      "word": "csendben",
+      "start": 13.586,
+      "end": 14.287
+    },
+    {
+      "word": "elkopik",
+      "start": 14.287,
+      "end": 14.9
+    },
+    {
+      "word": "mindössze",
+      "start": 14.9,
+      "end": 15.688
+    },
+    {
+      "word": "tíz",
+      "start": 15.688,
+      "end": 15.951
+    },
+    {
+      "word": "ilyen",
+      "start": 15.951,
+      "end": 16.389
+    },
+    {
+      "word": "törzsvendéged,",
+      "start": 16.389,
+      "end": 17.528
+    },
+    {
+      "word": "az",
+      "start": 17.528,
+      "end": 17.703
+    },
+    {
+      "word": "másfél",
+      "start": 17.703,
+      "end": 18.229
+    },
+    {
+      "word": "millió",
+      "start": 18.229,
+      "end": 18.754
+    },
+    {
+      "word": "forint",
+      "start": 18.754,
+      "end": 19.28
+    },
+    {
+      "word": "kieső",
+      "start": 19.28,
+      "end": 19.718
+    },
+    {
+      "word": "forgalom.",
+      "start": 19.718,
+      "end": 20.419
+    },
+    {
+      "word": "Ne",
+      "start": 20.419,
+      "end": 20.661
+    },
+    {
+      "word": "hagyd,",
+      "start": 20.661,
+      "end": 21.267
+    },
+    {
+      "word": "hogy",
+      "start": 21.267,
+      "end": 21.752
+    },
+    {
+      "word": "szó",
+      "start": 21.752,
+      "end": 22.116
+    },
+    {
+      "word": "nélkül",
+      "start": 22.116,
+      "end": 22.843
+    },
+    {
+      "word": "eltűnjenek.",
+      "start": 22.843,
+      "end": 24.055
+    },
+    {
+      "word": "QUARDS.",
+      "start": 24.055,
+      "end": 25.611
+    }
+  ],
+  "source_text": "Egy elmaradt kávé ezerötszáz forint. Tényleg csak ennyit veszítesz? Számoljunk teljesen józanul: heti két látogatás egyetlen év alatt százötvenhatezer forint. Ha idén csendben elkopik mindössze tíz ilyen törzsvendéged, az másfél millió forint kieső forgalom. Ne hagyd, hogy szó nélkül eltűnjenek. QUARDS."
+}

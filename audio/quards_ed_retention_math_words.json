@@ -1,0 +1,242 @@
+{
+  "reel_id": "retention_math",
+  "voice": "hu-HU-NoemiNeural",
+  "audio_duration": 26.84,
+  "words": [
+    {
+      "word": "Három",
+      "start": 0.1,
+      "end": 0.646
+    },
+    {
+      "word": "hónapig",
+      "start": 0.646,
+      "end": 1.411
+    },
+    {
+      "word": "minden",
+      "start": 1.411,
+      "end": 2.067
+    },
+    {
+      "word": "reggel",
+      "start": 2.067,
+      "end": 2.722
+    },
+    {
+      "word": "nálad",
+      "start": 2.722,
+      "end": 3.269
+    },
+    {
+      "word": "kávézott.",
+      "start": 3.269,
+      "end": 4.143
+    },
+    {
+      "word": "Aztán",
+      "start": 4.093,
+      "end": 4.708
+    },
+    {
+      "word": "egyszer",
+      "start": 4.708,
+      "end": 5.568
+    },
+    {
+      "word": "csak",
+      "start": 5.568,
+      "end": 6.06
+    },
+    {
+      "word": "eltűnt.",
+      "start": 6.06,
+      "end": 6.797
+    },
+    {
+      "word": "Egy",
+      "start": 6.797,
+      "end": 7.06
+    },
+    {
+      "word": "új",
+      "start": 7.06,
+      "end": 7.236
+    },
+    {
+      "word": "vendég",
+      "start": 7.236,
+      "end": 7.762
+    },
+    {
+      "word": "megszerzése",
+      "start": 7.762,
+      "end": 8.727
+    },
+    {
+      "word": "akár",
+      "start": 8.727,
+      "end": 9.078
+    },
+    {
+      "word": "ötször",
+      "start": 9.078,
+      "end": 9.604
+    },
+    {
+      "word": "annyiba",
+      "start": 9.604,
+      "end": 10.218
+    },
+    {
+      "word": "kerül,",
+      "start": 10.218,
+      "end": 10.657
+    },
+    {
+      "word": "mint",
+      "start": 10.657,
+      "end": 11.008
+    },
+    {
+      "word": "megtartani",
+      "start": 11.008,
+      "end": 11.885
+    },
+    {
+      "word": "azt,",
+      "start": 11.885,
+      "end": 12.148
+    },
+    {
+      "word": "aki",
+      "start": 12.148,
+      "end": 12.411
+    },
+    {
+      "word": "már",
+      "start": 12.411,
+      "end": 12.674
+    },
+    {
+      "word": "tegnap",
+      "start": 12.674,
+      "end": 13.201
+    },
+    {
+      "word": "is",
+      "start": 13.201,
+      "end": 13.376
+    },
+    {
+      "word": "téged",
+      "start": 13.376,
+      "end": 13.815
+    },
+    {
+      "word": "választott.",
+      "start": 13.815,
+      "end": 14.692
+    },
+    {
+      "word": "Nem",
+      "start": 14.692,
+      "end": 14.986
+    },
+    {
+      "word": "mindig",
+      "start": 14.986,
+      "end": 15.574
+    },
+    {
+      "word": "új",
+      "start": 15.574,
+      "end": 15.77
+    },
+    {
+      "word": "hirdetés",
+      "start": 15.77,
+      "end": 16.554
+    },
+    {
+      "word": "kell",
+      "start": 16.554,
+      "end": 16.946
+    },
+    {
+      "word": "—",
+      "start": 16.946,
+      "end": 17.044
+    },
+    {
+      "word": "hanem",
+      "start": 17.044,
+      "end": 17.535
+    },
+    {
+      "word": "egy",
+      "start": 17.535,
+      "end": 17.829
+    },
+    {
+      "word": "jó",
+      "start": 17.829,
+      "end": 18.025
+    },
+    {
+      "word": "ok",
+      "start": 18.025,
+      "end": 18.221
+    },
+    {
+      "word": "a",
+      "start": 18.221,
+      "end": 18.319
+    },
+    {
+      "word": "következő",
+      "start": 18.319,
+      "end": 19.201
+    },
+    {
+      "word": "látogatásra.",
+      "start": 19.201,
+      "end": 20.279
+    },
+    {
+      "word": "QUARDS.",
+      "start": 20.279,
+      "end": 21.848
+    },
+    {
+      "word": "Digitális",
+      "start": 21.848,
+      "end": 22.803
+    },
+    {
+      "word": "törzsvásárló",
+      "start": 22.803,
+      "end": 24.076
+    },
+    {
+      "word": "program,",
+      "start": 24.076,
+      "end": 24.819
+    },
+    {
+      "word": "letöltendő",
+      "start": 24.819,
+      "end": 25.88
+    },
+    {
+      "word": "app",
+      "start": 25.88,
+      "end": 26.198
+    },
+    {
+      "word": "nélkül.",
+      "start": 26.198,
+      "end": 26.835
+    }
+  ]
+}

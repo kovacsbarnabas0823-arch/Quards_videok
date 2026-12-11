@@ -1,0 +1,233 @@
+{
+  "reel_id": "margin_protection",
+  "voice": "hu-HU-NoemiNeural",
+  "audio_duration": 25.95,
+  "words": [
+    {
+      "word": "Egy",
+      "start": 0.1,
+      "end": 0.372
+    },
+    {
+      "word": "mínusz",
+      "start": 0.372,
+      "end": 0.917
+    },
+    {
+      "word": "húsz",
+      "start": 0.917,
+      "end": 1.28
+    },
+    {
+      "word": "százalékos",
+      "start": 1.28,
+      "end": 2.188
+    },
+    {
+      "word": "akció",
+      "start": 2.188,
+      "end": 2.642
+    },
+    {
+      "word": "a",
+      "start": 2.642,
+      "end": 2.733
+    },
+    {
+      "word": "nyereséged",
+      "start": 2.733,
+      "end": 3.641
+    },
+    {
+      "word": "több",
+      "start": 3.641,
+      "end": 4.004
+    },
+    {
+      "word": "mint",
+      "start": 4.004,
+      "end": 4.367
+    },
+    {
+      "word": "felét",
+      "start": 4.367,
+      "end": 4.821
+    },
+    {
+      "word": "elégeti.",
+      "start": 4.821,
+      "end": 5.457
+    },
+    {
+      "word": "Harmincöt",
+      "start": 5.407,
+      "end": 6.212
+    },
+    {
+      "word": "százalékos",
+      "start": 6.212,
+      "end": 7.107
+    },
+    {
+      "word": "árrésnél",
+      "start": 7.107,
+      "end": 7.823
+    },
+    {
+      "word": "egy",
+      "start": 7.823,
+      "end": 8.091
+    },
+    {
+      "word": "kupon",
+      "start": 8.091,
+      "end": 8.538
+    },
+    {
+      "word": "azonnal",
+      "start": 8.538,
+      "end": 9.164
+    },
+    {
+      "word": "lenullázza",
+      "start": 9.164,
+      "end": 10.059
+    },
+    {
+      "word": "a",
+      "start": 10.059,
+      "end": 10.149
+    },
+    {
+      "word": "profit",
+      "start": 10.149,
+      "end": 10.685
+    },
+    {
+      "word": "nagy",
+      "start": 10.685,
+      "end": 11.043
+    },
+    {
+      "word": "részét.",
+      "start": 11.043,
+      "end": 11.58
+    },
+    {
+      "word": "Ezzel",
+      "start": 11.58,
+      "end": 11.994
+    },
+    {
+      "word": "szemben",
+      "start": 11.994,
+      "end": 12.573
+    },
+    {
+      "word": "a",
+      "start": 12.573,
+      "end": 12.655
+    },
+    {
+      "word": "tizedik",
+      "start": 12.655,
+      "end": 13.234
+    },
+    {
+      "word": "ajándék",
+      "start": 13.234,
+      "end": 13.814
+    },
+    {
+      "word": "kávé",
+      "start": 13.814,
+      "end": 14.144
+    },
+    {
+      "word": "kilenc",
+      "start": 14.144,
+      "end": 14.641
+    },
+    {
+      "word": "teljes",
+      "start": 14.641,
+      "end": 15.137
+    },
+    {
+      "word": "árú",
+      "start": 15.137,
+      "end": 15.385
+    },
+    {
+      "word": "vásárlást",
+      "start": 15.385,
+      "end": 16.13
+    },
+    {
+      "word": "hoz,",
+      "start": 16.13,
+      "end": 16.378
+    },
+    {
+      "word": "az",
+      "start": 16.378,
+      "end": 16.543
+    },
+    {
+      "word": "árrésed",
+      "start": 16.543,
+      "end": 17.122
+    },
+    {
+      "word": "kilencvenhét",
+      "start": 17.122,
+      "end": 18.115
+    },
+    {
+      "word": "százaléka",
+      "start": 18.115,
+      "end": 18.86
+    },
+    {
+      "word": "pedig",
+      "start": 18.86,
+      "end": 19.273
+    },
+    {
+      "word": "megmarad.",
+      "start": 19.273,
+      "end": 19.935
+    },
+    {
+      "word": "Ne",
+      "start": 19.935,
+      "end": 20.369
+    },
+    {
+      "word": "leárazz.",
+      "start": 20.369,
+      "end": 21.886
+    },
+    {
+      "word": "Jutalmazd",
+      "start": 21.886,
+      "end": 23.216
+    },
+    {
+      "word": "a",
+      "start": 23.216,
+      "end": 23.364
+    },
+    {
+      "word": "hűséget.",
+      "start": 23.364,
+      "end": 24.399
+    },
+    {
+      "word": "QUARDS.",
+      "start": 24.399,
+      "end": 25.955
+    }
+  ],
+  "source_text": "Egy mínusz húsz százalékos akció a nyereséged több mint felét elégeti. Harmincöt százalékos árrésnél egy kupon azonnal lenullázza a profit nagy részét. Ezzel szemben a tizedik ajándék kávé kilenc teljes árú vásárlást hoz, az árrésed kilencvenhét százaléka pedig megmarad. Ne leárazz. Jutalmazd a hűséget. QUARDS."
+}

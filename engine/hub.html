@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QUARDS Tartalom Hub · 19 Reel &amp; B2B Értékposzt</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #0A0806;
+            --surface: #14100C;
+            --card: #1A140F;
+            --border: rgba(212, 175, 55, 0.22);
+            --gold: #D4AF37;
+            --gold-soft: #E5C97B;
+            --text: #F4EFE6;
+            --muted: #A99B87;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            background: radial-gradient(circle at 50% 0%, #1C140C 0%, var(--bg) 55%);
+            color: var(--text);
+            font-family: 'Plus Jakarta Sans', -apple-system, sans-serif;
+            min-height: 100vh;
+            padding: 36px 24px 64px;
+        }
+        .wrap { max-width: 1180px; margin: 0 auto; }
+        .header {
+            display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+            gap: 20px; padding-bottom: 24px; border-bottom: 1px solid var(--border); margin-bottom: 28px;
+        }
+        .brand { display: flex; align-items: center; gap: 16px; }
+        .brand img { height: 34px; }
+        .badge {
+            font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase;
+            color: var(--gold-soft); background: rgba(212, 175, 55, 0.12);
+            border: 1px solid var(--border); padding: 6px 12px; border-radius: 99px;
+        }
+        .btn-gold {
+            display: inline-flex; align-items: center; gap: 8px; text-decoration: none;
+            background: linear-gradient(135deg, #E5C97B, #C59B27); color: #120E0B;
+            font-weight: 800; font-size: 13px; padding: 11px 18px; border-radius: 12px;
+            border: none; cursor: pointer; transition: transform .15s;
+        }
+        .btn-gold:hover { transform: translateY(-1px); }
+        .btn-ghost {
+            display: inline-flex; align-items: center; gap: 6px; text-decoration: none;
+            background: rgba(255,255,255,0.04); color: var(--gold-soft);
+            border: 1px solid var(--border); font-weight: 600; font-size: 12px;
+            padding: 8px 13px; border-radius: 10px; cursor: pointer;
+        }
+        .btn-ghost:hover { background: rgba(212,175,55,0.12); }
+        .intro {
+            display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between;
+            gap: 16px; margin-bottom: 24px;
+        }
+        h1 { font-family: 'Playfair Display', Georgia, serif; font-size: 34px; font-weight: 600; line-height: 1.15; }
+        .sub { color: var(--muted); font-size: 14px; margin-top: 6px; max-width: 680px; line-height: 1.5; }
+        .search {
+            background: var(--surface); border: 1px solid var(--border); color: var(--text);
+            padding: 10px 14px; border-radius: 10px; font-size: 13px; width: 270px; outline: none;
+        }
+        .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 16px; }
+        .card {
+            background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+            padding: 18px; display: flex; flex-direction: column; gap: 12px;
+        }
+        .card.featured { border-color: rgba(229, 201, 123, 0.55); box-shadow: 0 12px 30px rgba(0,0,0,0.35); }
+        .meta { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+        .cat { font-size: 10.5px; font-weight: 700; letter-spacing: 0.7px; text-transform: uppercase; color: var(--gold-soft); }
+        .day { font-size: 10.5px; color: var(--muted); }
+        .title { font-family: 'Playfair Display', Georgia, serif; font-size: 19px; font-weight: 600; line-height: 1.3; }
+        .actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 4px; }
+        .modal-bg {
+            position: fixed; inset: 0; background: rgba(0,0,0,0.78); backdrop-filter: blur(6px);
+            display: none; align-items: center; justify-content: center; padding: 20px; z-index: 99;
+        }
+        .modal-bg.open { display: flex; }
+        .modal {
+            background: #14100C; border: 1px solid var(--border); border-radius: 18px;
+            max-width: 760px; width: 100%; max-height: 86vh; overflow-y: auto; padding: 26px;
+        }
+        .post-box {
+            background: #0D0A08; border: 1px solid rgba(255,255,255,0.08); border-radius: 12px;
+            padding: 16px; white-space: pre-wrap; font-size: 13.5px; line-height: 1.65; color: #EFE9DF;
+            margin: 12px 0 16px;
+        }
+        .label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.8px; color: var(--gold-soft); }
+    </style>
+</head>
+<body>
+    <div class="wrap">
+        <div class="header">
+            <div class="brand">
+                <img src="../assets/quards/quards-lockup-horizontal-1200.png" alt="QUARDS">
+                <span class="badge">QUARDS Cinema 8.0 · 19 Reel &amp; Értékposzt</span>
+            </div>
+            <a class="btn-gold" href="quards_studio.html">🎬 Videó Stúdió Megnyitása →</a>
+        </div>
+
+        <div class="intro">
+            <div>
+                <h1>QUARDS Tartalomkönyvtár</h1>
+                <p class="sub">19 kész vendéglátós pszichológiai &amp; törzsvendég-stratégiai Reel sablon, hozzájuk tartozó Instagram/TikTok/LinkedIn kísérőposztokkal és kitűzött kommentekkel.</p>
+            </div>
+            <input class="search" id="search" type="search" placeholder="Keresés témára vagy címre...">
+        </div>
+
+        <div class="grid" id="grid"></div>
+    </div>
+
+    <div class="modal-bg" id="modal-bg">
+        <div class="modal">
+            <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:12px; margin-bottom:14px;">
+                <div>
+                    <div class="cat" id="m-cat"></div>
+                    <h2 style="font-family:'Playfair Display',serif; font-size:24px; margin-top:4px;" id="m-title"></h2>
+                </div>
+                <button class="btn-ghost" id="m-close">✕ Bezárás</button>
+            </div>
+            <div class="label">Instagram / Reels / TikTok Posztszöveg</div>
+            <div class="post-box" id="m-caption"></div>
+            <div style="display:flex; gap:8px; margin-bottom:18px; flex-wrap:wrap;">
+                <button class="btn-gold" id="m-copy-cap">📋 Poszt másolása</button>
+                <a class="btn-ghost" id="m-open-studio" href="#">🎬 Megnyitás a Stúdióban</a>
+            </div>
+            <div id="m-alt-wrap" style="display:none;">
+                <div class="label" id="m-alt-label">LinkedIn / Alternatív Poszt</div>
+                <div class="post-box" id="m-alt"></div>
+                <button class="btn-ghost" id="m-copy-alt" style="margin-bottom:18px;">📋 Alternatív poszt másolása</button>
+            </div>
+            <div id="m-pin-wrap" style="display:none;">
+                <div class="label">Kitűzött Első Komment (CTA)</div>
+                <div class="post-box" id="m-pin"></div>
+                <button class="btn-ghost" id="m-copy-pin">📋 Komment másolása</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let items = [];
+        const grid = document.getElementById('grid');
+        const search = document.getElementById('search');
+        const modalBg = document.getElementById('modal-bg');
+
+        function copyText(txt, btn) {
+            navigator.clipboard.writeText(txt).then(() => {
+                const old = btn.textContent;
+                btn.textContent = '✓ Kimásolva!';
+                setTimeout(() => btn.textContent = old, 1400);
+            });
+        }
+
+        function openModal(item) {
+            document.getElementById('m-cat').textContent = item.category || 'QUARDS';
+            document.getElementById('m-title').textContent = item.title || item.id;
+            document.getElementById('m-caption').textContent = item.caption_hu || '';
+            document.getElementById('m-open-studio').href = `quards_studio.html?reel=${encodeURIComponent(item.id)}`;
+            document.getElementById('m-copy-cap').onclick = function() { copyText(item.caption_hu || '', this); };
+
+            const altWrap = document.getElementById('m-alt-wrap');
+            if (item.alt_post) {
+                altWrap.style.display = 'block';
+                document.getElementById('m-alt-label').textContent = item.alt_label || 'LinkedIn Poszt';
+                document.getElementById('m-alt').textContent = item.alt_post;
+                document.getElementById('m-copy-alt').onclick = function() { copyText(item.alt_post, this); };
+            } else {
+                altWrap.style.display = 'none';
+            }
+
+            const pinWrap = document.getElementById('m-pin-wrap');
+            if (item.pinned_comment_hu) {
+                pinWrap.style.display = 'block';
+                document.getElementById('m-pin').textContent = item.pinned_comment_hu;
+                document.getElementById('m-copy-pin').onclick = function() { copyText(item.pinned_comment_hu, this); };
+            } else {
+                pinWrap.style.display = 'none';
+            }
+
+            modalBg.classList.add('open');
+        }
+
+        document.getElementById('m-close').onclick = () => modalBg.classList.remove('open');
+        modalBg.onclick = e => { if (e.target === modalBg) modalBg.classList.remove('open'); };
+
+        function render(filter = '') {
+            const q = filter.trim().toLowerCase();
+            grid.innerHTML = '';
+            items.filter(it => !q || (it.title + ' ' + it.category + ' ' + (it.caption_hu || '')).toLowerCase().includes(q))
+                .forEach((it, idx) => {
+                    const el = document.createElement('div');
+                    el.className = 'card' + (it.featured ? ' featured' : '');
+                    el.innerHTML = `
+                        <div class="meta">
+                            <span class="cat">${it.category || 'QUARDS'}</span>
+                            <span class="day">#${idx + 1}${it.day ? ' · ' + it.day : ''}</span>
+                        </div>
+                        <div class="title">${it.title}</div>
+                        <div class="actions">
+                            <a class="btn-gold" style="padding:8px 13px; font-size:12px;" href="quards_studio.html?reel=${encodeURIComponent(it.id)}">🎬 Stúdió</a>
+                            <button class="btn-ghost" type="button">📝 Értékposzt olvasása</button>
+                        </div>
+                    `;
+                    el.querySelector('button').onclick = () => openModal(it);
+                    grid.appendChild(el);
+                });
+        }
+
+        search.addEventListener('input', () => render(search.value));
+
+        fetch('../output/hub_catalog.json')
+            .then(r => r.json())
+            .then(data => {
+                items = data.quards || [];
+                render();
+            });
+    </script>
+</body>
+</html>

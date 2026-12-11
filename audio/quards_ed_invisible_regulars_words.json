@@ -1,0 +1,203 @@
+{
+  "reel_id": "invisible_regulars",
+  "voice": "hu-HU-NoemiNeural",
+  "audio_duration": 22.1,
+  "words": [
+    {
+      "word": "Ma",
+      "start": 0.1,
+      "end": 0.351
+    },
+    {
+      "word": "száz",
+      "start": 0.351,
+      "end": 0.852
+    },
+    {
+      "word": "ember",
+      "start": 0.852,
+      "end": 1.48
+    },
+    {
+      "word": "fizetett",
+      "start": 1.48,
+      "end": 2.483
+    },
+    {
+      "word": "nálad.",
+      "start": 2.483,
+      "end": 3.11
+    },
+    {
+      "word": "De",
+      "start": 3.06,
+      "end": 3.259
+    },
+    {
+      "word": "látod-e,",
+      "start": 3.259,
+      "end": 3.858
+    },
+    {
+      "word": "mikor",
+      "start": 3.858,
+      "end": 4.356
+    },
+    {
+      "word": "marad",
+      "start": 4.356,
+      "end": 4.855
+    },
+    {
+      "word": "el",
+      "start": 4.855,
+      "end": 5.054
+    },
+    {
+      "word": "csendben",
+      "start": 5.054,
+      "end": 5.852
+    },
+    {
+      "word": "az",
+      "start": 5.852,
+      "end": 6.051
+    },
+    {
+      "word": "a",
+      "start": 6.051,
+      "end": 6.151
+    },
+    {
+      "word": "húsz",
+      "start": 6.151,
+      "end": 6.55
+    },
+    {
+      "word": "százalék,",
+      "start": 6.55,
+      "end": 7.348
+    },
+    {
+      "word": "aki",
+      "start": 7.348,
+      "end": 7.647
+    },
+    {
+      "word": "a",
+      "start": 7.647,
+      "end": 7.746
+    },
+    {
+      "word": "bevételed",
+      "start": 7.746,
+      "end": 8.644
+    },
+    {
+      "word": "felét",
+      "start": 8.644,
+      "end": 9.142
+    },
+    {
+      "word": "hozza?",
+      "start": 9.142,
+      "end": 9.641
+    },
+    {
+      "word": "Egy",
+      "start": 9.641,
+      "end": 9.905
+    },
+    {
+      "word": "törzsvendég",
+      "start": 9.905,
+      "end": 10.872
+    },
+    {
+      "word": "nem",
+      "start": 10.872,
+      "end": 11.136
+    },
+    {
+      "word": "panaszkodik,",
+      "start": 11.136,
+      "end": 12.104
+    },
+    {
+      "word": "amikor",
+      "start": 12.104,
+      "end": 12.631
+    },
+    {
+      "word": "elkopik",
+      "start": 12.631,
+      "end": 13.247
+    },
+    {
+      "word": "—",
+      "start": 13.247,
+      "end": 13.335
+    },
+    {
+      "word": "csak",
+      "start": 13.335,
+      "end": 13.687
+    },
+    {
+      "word": "megváltozik",
+      "start": 13.687,
+      "end": 14.654
+    },
+    {
+      "word": "az",
+      "start": 14.654,
+      "end": 14.83
+    },
+    {
+      "word": "útvonala.",
+      "start": 14.83,
+      "end": 15.534
+    },
+    {
+      "word": "Egyetlen",
+      "start": 15.534,
+      "end": 16.25
+    },
+    {
+      "word": "figyelmes,",
+      "start": 16.25,
+      "end": 17.056
+    },
+    {
+      "word": "személyes",
+      "start": 17.056,
+      "end": 17.861
+    },
+    {
+      "word": "gesztus",
+      "start": 17.861,
+      "end": 18.488
+    },
+    {
+      "word": "pont",
+      "start": 18.488,
+      "end": 18.846
+    },
+    {
+      "word": "jókor",
+      "start": 18.846,
+      "end": 19.294
+    },
+    {
+      "word": "visszahozhatja.",
+      "start": 19.294,
+      "end": 20.547
+    },
+    {
+      "word": "QUARDS.",
+      "start": 20.547,
+      "end": 22.103
+    }
+  ],
+  "source_text": "Ma száz ember fizetett nálad. De látod-e, mikor marad el csendben az a húsz százalék, aki a bevételed felét hozza? Egy törzsvendég nem panaszkodik, amikor elkopik — csak megváltozik az útvonala. Egyetlen figyelmes, személyes gesztus pont jókor visszahozhatja. QUARDS."
+}

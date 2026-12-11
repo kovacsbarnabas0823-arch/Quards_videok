@@ -1,0 +1,188 @@
+{
+  "reel_id": "multi_location_scale",
+  "voice": "hu-HU-NoemiNeural",
+  "audio_duration": 23.3,
+  "words": [
+    {
+      "word": "Az",
+      "start": 0.1,
+      "end": 0.306
+    },
+    {
+      "word": "első",
+      "start": 0.306,
+      "end": 0.717
+    },
+    {
+      "word": "üzletben",
+      "start": 0.717,
+      "end": 1.54
+    },
+    {
+      "word": "még",
+      "start": 1.54,
+      "end": 1.848
+    },
+    {
+      "word": "fejből",
+      "start": 1.848,
+      "end": 2.466
+    },
+    {
+      "word": "ismerted",
+      "start": 2.466,
+      "end": 3.288
+    },
+    {
+      "word": "a",
+      "start": 3.288,
+      "end": 3.391
+    },
+    {
+      "word": "törzsvendégeket.",
+      "start": 3.391,
+      "end": 4.934
+    },
+    {
+      "word": "De",
+      "start": 4.884,
+      "end": 5.132
+    },
+    {
+      "word": "mi",
+      "start": 5.132,
+      "end": 5.381
+    },
+    {
+      "word": "történik",
+      "start": 5.381,
+      "end": 6.375
+    },
+    {
+      "word": "a",
+      "start": 6.375,
+      "end": 6.499
+    },
+    {
+      "word": "hatodiknál?",
+      "start": 6.499,
+      "end": 7.741
+    },
+    {
+      "word": "Egyetlen",
+      "start": 7.741,
+      "end": 8.392
+    },
+    {
+      "word": "digitális",
+      "start": 8.392,
+      "end": 9.124
+    },
+    {
+      "word": "Wallet",
+      "start": 9.124,
+      "end": 9.612
+    },
+    {
+      "word": "kártyával",
+      "start": 9.612,
+      "end": 10.345
+    },
+    {
+      "word": "mind",
+      "start": 10.345,
+      "end": 10.67
+    },
+    {
+      "word": "a",
+      "start": 10.67,
+      "end": 10.751
+    },
+    {
+      "word": "hat",
+      "start": 10.751,
+      "end": 10.996
+    },
+    {
+      "word": "helyszíned",
+      "start": 10.996,
+      "end": 11.809
+    },
+    {
+      "word": "összekapcsolódik.",
+      "start": 11.809,
+      "end": 13.111
+    },
+    {
+      "word": "A",
+      "start": 13.111,
+      "end": 13.214
+    },
+    {
+      "word": "reggeli",
+      "start": 13.214,
+      "end": 13.937
+    },
+    {
+      "word": "kávé",
+      "start": 13.937,
+      "end": 14.35
+    },
+    {
+      "word": "pecsétje",
+      "start": 14.35,
+      "end": 15.176
+    },
+    {
+      "word": "délután",
+      "start": 15.176,
+      "end": 15.898
+    },
+    {
+      "word": "a",
+      "start": 15.898,
+      "end": 16.002
+    },
+    {
+      "word": "fagyizóban",
+      "start": 16.002,
+      "end": 17.034
+    },
+    {
+      "word": "is",
+      "start": 17.034,
+      "end": 17.241
+    },
+    {
+      "word": "él.",
+      "start": 17.241,
+      "end": 17.447
+    },
+    {
+      "word": "Növekedj",
+      "start": 17.447,
+      "end": 18.606
+    },
+    {
+      "word": "nagyra.",
+      "start": 18.606,
+      "end": 19.476
+    },
+    {
+      "word": "Maradj",
+      "start": 19.476,
+      "end": 20.384
+    },
+    {
+      "word": "személyes.",
+      "start": 20.384,
+      "end": 21.746
+    },
+    {
+      "word": "QUARDS.",
+      "start": 21.746,
+      "end": 23.302
+    }
+  ],
+  "source_text": "Az első üzletben még fejből ismerted a törzsvendégeket. De mi történik a hatodiknál? Egyetlen digitális Wallet kártyával mind a hat helyszíned összekapcsolódik. A reggeli kávé pecsétje délután a fagyizóban is él. Növekedj nagyra. Maradj személyes. QUARDS."
+}

@@ -1,0 +1,252 @@
+{
+  "reel_id": "quiet_hours",
+  "voice": "hu-HU-NoemiNeural",
+  "audio_duration": 26.81,
+  "words": [
+    {
+      "word": "Fél",
+      "start": 0.1,
+      "end": 0.784
+    },
+    {
+      "word": "hat",
+      "start": 0.784,
+      "end": 1.469
+    },
+    {
+      "word": "van.",
+      "start": 1.469,
+      "end": 2.153
+    },
+    {
+      "word": "Közeleg",
+      "start": 2.103,
+      "end": 2.768
+    },
+    {
+      "word": "a",
+      "start": 2.768,
+      "end": 2.863
+    },
+    {
+      "word": "zárás,",
+      "start": 2.863,
+      "end": 3.338
+    },
+    {
+      "word": "a",
+      "start": 3.338,
+      "end": 3.433
+    },
+    {
+      "word": "pultban",
+      "start": 3.433,
+      "end": 4.098
+    },
+    {
+      "word": "pedig",
+      "start": 4.098,
+      "end": 4.573
+    },
+    {
+      "word": "még",
+      "start": 4.573,
+      "end": 4.858
+    },
+    {
+      "word": "ott",
+      "start": 4.858,
+      "end": 5.143
+    },
+    {
+      "word": "sorakoznak",
+      "start": 5.143,
+      "end": 6.093
+    },
+    {
+      "word": "a",
+      "start": 6.093,
+      "end": 6.188
+    },
+    {
+      "word": "friss",
+      "start": 6.188,
+      "end": 6.663
+    },
+    {
+      "word": "sütemények.",
+      "start": 6.663,
+      "end": 7.613
+    },
+    {
+      "word": "Két",
+      "start": 7.613,
+      "end": 7.892
+    },
+    {
+      "word": "utcával",
+      "start": 7.892,
+      "end": 8.543
+    },
+    {
+      "word": "arrébb",
+      "start": 8.543,
+      "end": 9.1
+    },
+    {
+      "word": "talán",
+      "start": 9.1,
+      "end": 9.565
+    },
+    {
+      "word": "épp",
+      "start": 9.565,
+      "end": 9.844
+    },
+    {
+      "word": "a",
+      "start": 9.844,
+      "end": 9.937
+    },
+    {
+      "word": "törzsvendéged",
+      "start": 9.937,
+      "end": 11.145
+    },
+    {
+      "word": "gondolkodik",
+      "start": 11.145,
+      "end": 12.168
+    },
+    {
+      "word": "azon,",
+      "start": 12.168,
+      "end": 12.54
+    },
+    {
+      "word": "mit",
+      "start": 12.54,
+      "end": 12.818
+    },
+    {
+      "word": "vigyen",
+      "start": 12.818,
+      "end": 13.376
+    },
+    {
+      "word": "haza.",
+      "start": 13.376,
+      "end": 13.748
+    },
+    {
+      "word": "A",
+      "start": 13.748,
+      "end": 13.836
+    },
+    {
+      "word": "QUARDS-szal",
+      "start": 13.836,
+      "end": 14.721
+    },
+    {
+      "word": "közvetlenül",
+      "start": 14.721,
+      "end": 15.694
+    },
+    {
+      "word": "a",
+      "start": 15.694,
+      "end": 15.782
+    },
+    {
+      "word": "zárképernyőjére",
+      "start": 15.782,
+      "end": 17.109
+    },
+    {
+      "word": "küldhetsz",
+      "start": 17.109,
+      "end": 17.905
+    },
+    {
+      "word": "egy",
+      "start": 17.905,
+      "end": 18.171
+    },
+    {
+      "word": "őszinte,",
+      "start": 18.171,
+      "end": 18.79
+    },
+    {
+      "word": "jó",
+      "start": 18.79,
+      "end": 18.967
+    },
+    {
+      "word": "ajánlatot",
+      "start": 18.967,
+      "end": 19.763
+    },
+    {
+      "word": "—",
+      "start": 19.763,
+      "end": 19.851
+    },
+    {
+      "word": "hirdetési",
+      "start": 19.851,
+      "end": 20.647
+    },
+    {
+      "word": "költség",
+      "start": 20.647,
+      "end": 21.266
+    },
+    {
+      "word": "nélkül.",
+      "start": 21.266,
+      "end": 21.797
+    },
+    {
+      "word": "Neki",
+      "start": 21.797,
+      "end": 22.206
+    },
+    {
+      "word": "figyelmesség,",
+      "start": 22.206,
+      "end": 23.434
+    },
+    {
+      "word": "neked",
+      "start": 23.434,
+      "end": 23.945
+    },
+    {
+      "word": "kevesebb",
+      "start": 23.945,
+      "end": 24.764
+    },
+    {
+      "word": "selejt",
+      "start": 24.764,
+      "end": 25.378
+    },
+    {
+      "word": "és",
+      "start": 25.378,
+      "end": 25.582
+    },
+    {
+      "word": "plusz",
+      "start": 25.582,
+      "end": 26.094
+    },
+    {
+      "word": "bevétel.",
+      "start": 26.094,
+      "end": 26.81
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "reel_id": "zeigarnik_receipt",
+  "voice": "hu-HU-NoemiNeural",
+  "source_text": "Egy papírblokkot négy másodperc alatt gyűr össze a vendég. Miért? Mert a lezárt számla pszichológiailag véget vet a történetnek. Bluma Zeigarnik bizonyította: az emberi agy kétszer jobban emlékszik a félbehagyott folyamatokra, mint a befejezettekre. Egy gyűlő Wallet kártya nyitva hagyja a gyűrűt — és visszahívja a vendéget. QUARDS.",
+  "audio_duration": 26.72,
+  "words": [
+    {
+      "word": "Egy",
+      "start": 0.1,
+      "end": 0.378
+    },
+    {
+      "word": "papírblokkot",
+      "start": 0.378,
+      "end": 1.49
+    },
+    {
+      "word": "négy",
+      "start": 1.49,
+      "end": 1.86
+    },
+    {
+      "word": "másodperc",
+      "start": 1.86,
+      "end": 2.694
+    },
+    {
+      "word": "alatt",
+      "start": 2.694,
+      "end": 3.158
+    },
+    {
+      "word": "gyűr",
+      "start": 3.158,
+      "end": 3.528
+    },
+    {
+      "word": "össze",
+      "start": 3.528,
+      "end": 3.991
+    },
+    {
+      "word": "a",
+      "start": 3.991,
+      "end": 4.084
+    },
+    {
+      "word": "vendég.",
+      "start": 4.084,
+      "end": 4.64
+    },
+    {
+      "word": "Miért?",
+      "start": 4.59,
+      "end": 6.325
+    },
+    {
+      "word": "Mert",
+      "start": 6.325,
+      "end": 6.692
+    },
+    {
+      "word": "a",
+      "start": 6.692,
+      "end": 6.783
+    },
+    {
+      "word": "lezárt",
+      "start": 6.783,
+      "end": 7.334
+    },
+    {
+      "word": "számla",
+      "start": 7.334,
+      "end": 7.884
+    },
+    {
+      "word": "pszichológiailag",
+      "start": 7.884,
+      "end": 9.351
+    },
+    {
+      "word": "véget",
+      "start": 9.351,
+      "end": 9.81
+    },
+    {
+      "word": "vet",
+      "start": 9.81,
+      "end": 10.085
+    },
+    {
+      "word": "a",
+      "start": 10.085,
+      "end": 10.176
+    },
+    {
+      "word": "történetnek.",
+      "start": 10.176,
+      "end": 11.185
+    },
+    {
+      "word": "Bluma",
+      "start": 11.185,
+      "end": 11.591
+    },
+    {
+      "word": "Zeigarnik",
+      "start": 11.591,
+      "end": 12.32
+    },
+    {
+      "word": "bizonyította:",
+      "start": 12.32,
+      "end": 13.294
+    },
+    {
+      "word": "az",
+      "start": 13.294,
+      "end": 13.456
+    },
+    {
+      "word": "emberi",
+      "start": 13.456,
+      "end": 13.943
+    },
+    {
+      "word": "agy",
+      "start": 13.943,
+      "end": 14.186
+    },
+    {
+      "word": "kétszer",
+      "start": 14.186,
+      "end": 14.754
+    },
+    {
+      "word": "jobban",
+      "start": 14.754,
+      "end": 15.24
+    },
+    {
+      "word": "emlékszik",
+      "start": 15.24,
+      "end": 15.97
+    },
+    {
+      "word": "a",
+      "start": 15.97,
+      "end": 16.051
+    },
+    {
+      "word": "félbehagyott",
+      "start": 16.051,
+      "end": 17.025
+    },
+    {
+      "word": "folyamatokra,",
+      "start": 17.025,
+      "end": 17.998
+    },
+    {
+      "word": "mint",
+      "start": 17.998,
+      "end": 18.322
+    },
+    {
+      "word": "a",
+      "start": 18.322,
+      "end": 18.404
+    },
+    {
+      "word": "befejezettekre.",
+      "start": 18.404,
+      "end": 19.539
+    },
+    {
+      "word": "Egy",
+      "start": 19.539,
+      "end": 19.811
+    },
+    {
+      "word": "gyűlő",
+      "start": 19.811,
+      "end": 20.265
+    },
+    {
+      "word": "Wallet",
+      "start": 20.265,
+      "end": 20.809
+    },
+    {
+      "word": "kártya",
+      "start": 20.809,
+      "end": 21.354
+    },
+    {
+      "word": "nyitva",
+      "start": 21.354,
+      "end": 21.898
+    },
+    {
+      "word": "hagyja",
+      "start": 21.898,
+      "end": 22.442
+    },
+    {
+      "word": "a",
+      "start": 22.442,
+      "end": 22.533
+    },
+    {
+      "word": "gyűrűt",
+      "start": 22.533,
+      "end": 23.077
+    },
+    {
+      "word": "—",
+      "start": 23.077,
+      "end": 23.168
+    },
+    {
+      "word": "és",
+      "start": 23.168,
+      "end": 23.349
+    },
+    {
+      "word": "visszahívja",
+      "start": 23.349,
+      "end": 24.347
+    },
+    {
+      "word": "a",
+      "start": 24.347,
+      "end": 24.438
+    },
+    {
+      "word": "vendéget.",
+      "start": 24.438,
+      "end": 25.164
+    },
+    {
+      "word": "QUARDS.",
+      "start": 25.164,
+      "end": 26.72
+    }
+  ]
+}

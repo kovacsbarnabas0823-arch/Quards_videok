@@ -1,0 +1,173 @@
+{
+  "reel_id": "apple_keynote",
+  "voice": "hu-HU-NoemiNeural",
+  "audio_duration": 20.6,
+  "words": [
+    {
+      "word": "Hűségprogram,",
+      "start": 0.1,
+      "end": 1.723
+    },
+    {
+      "word": "applikáció",
+      "start": 1.723,
+      "end": 3.076
+    },
+    {
+      "word": "nélkül.",
+      "start": 3.076,
+      "end": 3.888
+    },
+    {
+      "word": "Kettő",
+      "start": 3.838,
+      "end": 4.259
+    },
+    {
+      "word": "másodperc",
+      "start": 4.259,
+      "end": 5.018
+    },
+    {
+      "word": "a",
+      "start": 5.018,
+      "end": 5.102
+    },
+    {
+      "word": "pultnál,",
+      "start": 5.102,
+      "end": 5.692
+    },
+    {
+      "word": "és",
+      "start": 5.692,
+      "end": 5.861
+    },
+    {
+      "word": "máris",
+      "start": 5.861,
+      "end": 6.282
+    },
+    {
+      "word": "a",
+      "start": 6.282,
+      "end": 6.367
+    },
+    {
+      "word": "vendég",
+      "start": 6.367,
+      "end": 6.872
+    },
+    {
+      "word": "Apple",
+      "start": 6.872,
+      "end": 7.294
+    },
+    {
+      "word": "vagy",
+      "start": 7.294,
+      "end": 7.631
+    },
+    {
+      "word": "Google",
+      "start": 7.631,
+      "end": 8.137
+    },
+    {
+      "word": "Wallet",
+      "start": 8.137,
+      "end": 8.642
+    },
+    {
+      "word": "tárcájában",
+      "start": 8.642,
+      "end": 9.485
+    },
+    {
+      "word": "van",
+      "start": 9.485,
+      "end": 9.738
+    },
+    {
+      "word": "—",
+      "start": 9.738,
+      "end": 9.822
+    },
+    {
+      "word": "közvetlenül",
+      "start": 9.822,
+      "end": 10.749
+    },
+    {
+      "word": "a",
+      "start": 10.749,
+      "end": 10.834
+    },
+    {
+      "word": "bankkártyája",
+      "start": 10.834,
+      "end": 11.845
+    },
+    {
+      "word": "mellett.",
+      "start": 11.845,
+      "end": 12.435
+    },
+    {
+      "word": "Nulla",
+      "start": 12.435,
+      "end": 12.907
+    },
+    {
+      "word": "letöltés,",
+      "start": 12.907,
+      "end": 13.662
+    },
+    {
+      "word": "közvetlen",
+      "start": 13.662,
+      "end": 14.511
+    },
+    {
+      "word": "zárképernyős",
+      "start": 14.511,
+      "end": 15.644
+    },
+    {
+      "word": "üzenetek,",
+      "start": 15.644,
+      "end": 16.399
+    },
+    {
+      "word": "teljesen",
+      "start": 16.399,
+      "end": 17.154
+    },
+    {
+      "word": "a",
+      "start": 17.154,
+      "end": 17.249
+    },
+    {
+      "word": "te",
+      "start": 17.249,
+      "end": 17.437
+    },
+    {
+      "word": "arculatodra",
+      "start": 17.437,
+      "end": 18.476
+    },
+    {
+      "word": "szabva.",
+      "start": 18.476,
+      "end": 19.042
+    },
+    {
+      "word": "QUARDS.",
+      "start": 19.042,
+      "end": 20.598
+    }
+  ],
+  "source_text": "Hűségprogram, applikáció nélkül. Kettő másodperc a pultnál, és máris a vendég Apple vagy Google Wallet tárcájában van — közvetlenül a bankkártyája mellett. Nulla letöltés, közvetlen zárképernyős üzenetek, teljesen a te arculatodra szabva. QUARDS."
+}

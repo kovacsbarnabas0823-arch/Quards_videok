@@ -1,0 +1,228 @@
+{
+  "reel_id": "peak_end_rule",
+  "voice": "hu-HU-NoemiNeural",
+  "source_text": "Egy negyvenöt perces látogatásból a vendéged agya szinte mindent kitöröl. Daniel Kahneman Nobel-díjas kutatása szerint kétetlen pillanat alapján döntjük el, visszajövünk-e: a legemlékezetesebb csúcspont, és az utolsó tíz másodperc fizetéskor. Ha a távozás meleg, gördülékeny és személyes, ötcsillagos emlékként raktározza el a helyedet. QUARDS.",
+  "audio_duration": 26.32,
+  "words": [
+    {
+      "word": "Egy",
+      "start": 0.1,
+      "end": 0.358
+    },
+    {
+      "word": "negyvenöt",
+      "start": 0.358,
+      "end": 1.132
+    },
+    {
+      "word": "perces",
+      "start": 1.132,
+      "end": 1.649
+    },
+    {
+      "word": "látogatásból",
+      "start": 1.649,
+      "end": 2.681
+    },
+    {
+      "word": "a",
+      "start": 2.681,
+      "end": 2.767
+    },
+    {
+      "word": "vendéged",
+      "start": 2.767,
+      "end": 3.455
+    },
+    {
+      "word": "agya",
+      "start": 3.455,
+      "end": 3.799
+    },
+    {
+      "word": "szinte",
+      "start": 3.799,
+      "end": 4.316
+    },
+    {
+      "word": "mindent",
+      "start": 4.316,
+      "end": 4.918
+    },
+    {
+      "word": "kitöröl.",
+      "start": 4.918,
+      "end": 5.52
+    },
+    {
+      "word": "Daniel",
+      "start": 5.47,
+      "end": 5.976
+    },
+    {
+      "word": "Kahneman",
+      "start": 5.976,
+      "end": 6.65
+    },
+    {
+      "word": "Nobel-díjas",
+      "start": 6.65,
+      "end": 7.493
+    },
+    {
+      "word": "kutatása",
+      "start": 7.493,
+      "end": 8.167
+    },
+    {
+      "word": "szerint",
+      "start": 8.167,
+      "end": 8.757
+    },
+    {
+      "word": "kétetlen",
+      "start": 8.757,
+      "end": 9.432
+    },
+    {
+      "word": "pillanat",
+      "start": 9.432,
+      "end": 10.106
+    },
+    {
+      "word": "alapján",
+      "start": 10.106,
+      "end": 10.696
+    },
+    {
+      "word": "döntjük",
+      "start": 10.696,
+      "end": 11.286
+    },
+    {
+      "word": "el,",
+      "start": 11.286,
+      "end": 11.455
+    },
+    {
+      "word": "visszajövünk-e:",
+      "start": 11.455,
+      "end": 12.551
+    },
+    {
+      "word": "a",
+      "start": 12.551,
+      "end": 12.635
+    },
+    {
+      "word": "legemlékezetesebb",
+      "start": 12.635,
+      "end": 14.068
+    },
+    {
+      "word": "csúcspont,",
+      "start": 14.068,
+      "end": 14.827
+    },
+    {
+      "word": "és",
+      "start": 14.827,
+      "end": 14.995
+    },
+    {
+      "word": "az",
+      "start": 14.995,
+      "end": 15.164
+    },
+    {
+      "word": "utolsó",
+      "start": 15.164,
+      "end": 15.67
+    },
+    {
+      "word": "tíz",
+      "start": 15.67,
+      "end": 15.922
+    },
+    {
+      "word": "másodperc",
+      "start": 15.922,
+      "end": 16.681
+    },
+    {
+      "word": "fizetéskor.",
+      "start": 16.681,
+      "end": 17.524
+    },
+    {
+      "word": "Ha",
+      "start": 17.524,
+      "end": 17.709
+    },
+    {
+      "word": "a",
+      "start": 17.709,
+      "end": 17.802
+    },
+    {
+      "word": "távozás",
+      "start": 17.802,
+      "end": 18.451
+    },
+    {
+      "word": "meleg,",
+      "start": 18.451,
+      "end": 18.915
+    },
+    {
+      "word": "gördülékeny",
+      "start": 18.915,
+      "end": 19.935
+    },
+    {
+      "word": "és",
+      "start": 19.935,
+      "end": 20.12
+    },
+    {
+      "word": "személyes,",
+      "start": 20.12,
+      "end": 20.955
+    },
+    {
+      "word": "ötcsillagos",
+      "start": 20.955,
+      "end": 21.974
+    },
+    {
+      "word": "emlékként",
+      "start": 21.974,
+      "end": 22.809
+    },
+    {
+      "word": "raktározza",
+      "start": 22.809,
+      "end": 23.736
+    },
+    {
+      "word": "el",
+      "start": 23.736,
+      "end": 23.922
+    },
+    {
+      "word": "a",
+      "start": 23.922,
+      "end": 24.014
+    },
+    {
+      "word": "helyedet.",
+      "start": 24.014,
+      "end": 24.756
+    },
+    {
+      "word": "QUARDS.",
+      "start": 24.756,
+      "end": 26.325
+    }
+  ]
+}

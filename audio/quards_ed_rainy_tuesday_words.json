@@ -1,0 +1,198 @@
+{
+  "reel_id": "rainy_tuesday",
+  "voice": "hu-HU-NoemiNeural",
+  "audio_duration": 26.45,
+  "words": [
+    {
+      "word": "Kedd,",
+      "start": 0.1,
+      "end": 0.779
+    },
+    {
+      "word": "délután",
+      "start": 0.779,
+      "end": 1.968
+    },
+    {
+      "word": "három",
+      "start": 1.968,
+      "end": 2.817
+    },
+    {
+      "word": "óra.",
+      "start": 2.817,
+      "end": 3.327
+    },
+    {
+      "word": "Szakad",
+      "start": 3.277,
+      "end": 4.404
+    },
+    {
+      "word": "az",
+      "start": 4.404,
+      "end": 4.78
+    },
+    {
+      "word": "eső.",
+      "start": 4.78,
+      "end": 5.343
+    },
+    {
+      "word": "A",
+      "start": 5.343,
+      "end": 5.48
+    },
+    {
+      "word": "pult",
+      "start": 5.48,
+      "end": 6.029
+    },
+    {
+      "word": "teli,",
+      "start": 6.029,
+      "end": 6.578
+    },
+    {
+      "word": "az",
+      "start": 6.578,
+      "end": 6.853
+    },
+    {
+      "word": "asztalok",
+      "start": 6.853,
+      "end": 7.951
+    },
+    {
+      "word": "üresek.",
+      "start": 7.951,
+      "end": 8.774
+    },
+    {
+      "word": "Három",
+      "start": 8.774,
+      "end": 9.225
+    },
+    {
+      "word": "óra",
+      "start": 9.225,
+      "end": 9.496
+    },
+    {
+      "word": "kettőkor",
+      "start": 9.496,
+      "end": 10.217
+    },
+    {
+      "word": "megírsz",
+      "start": 10.217,
+      "end": 10.849
+    },
+    {
+      "word": "egyetlen",
+      "start": 10.849,
+      "end": 11.57
+    },
+    {
+      "word": "őszinte",
+      "start": 11.57,
+      "end": 12.201
+    },
+    {
+      "word": "üzenetet",
+      "start": 12.201,
+      "end": 12.923
+    },
+    {
+      "word": "a",
+      "start": 12.923,
+      "end": 13.013
+    },
+    {
+      "word": "QUARDS-ban.",
+      "start": 13.013,
+      "end": 13.825
+    },
+    {
+      "word": "Három",
+      "start": 13.825,
+      "end": 14.247
+    },
+    {
+      "word": "óra",
+      "start": 14.247,
+      "end": 14.501
+    },
+    {
+      "word": "háromkor",
+      "start": 14.501,
+      "end": 15.176
+    },
+    {
+      "word": "négyszázhúsz",
+      "start": 15.176,
+      "end": 16.19
+    },
+    {
+      "word": "törzsvendég",
+      "start": 16.19,
+      "end": 17.119
+    },
+    {
+      "word": "telefonja",
+      "start": 17.119,
+      "end": 17.879
+    },
+    {
+      "word": "egyszerre",
+      "start": 17.879,
+      "end": 18.639
+    },
+    {
+      "word": "felvillan.",
+      "start": 18.639,
+      "end": 19.399
+    },
+    {
+      "word": "Az",
+      "start": 19.399,
+      "end": 19.642
+    },
+    {
+      "word": "időjárást",
+      "start": 19.642,
+      "end": 20.737
+    },
+    {
+      "word": "nem",
+      "start": 20.737,
+      "end": 21.102
+    },
+    {
+      "word": "irányíthatod.",
+      "start": 21.102,
+      "end": 22.562
+    },
+    {
+      "word": "A",
+      "start": 22.562,
+      "end": 22.708
+    },
+    {
+      "word": "forgalmadat",
+      "start": 22.708,
+      "end": 24.312
+    },
+    {
+      "word": "igen.",
+      "start": 24.312,
+      "end": 24.896
+    },
+    {
+      "word": "QUARDS.",
+      "start": 24.896,
+      "end": 26.453
+    }
+  ],
+  "source_text": "Kedd, délután három óra. Szakad az eső. A pult teli, az asztalok üresek. Három óra kettőkor megírsz egyetlen őszinte üzenetet a QUARDS-ban. Három óra háromkor négyszázhúsz törzsvendég telefonja egyszerre felvillan. Az időjárást nem irányíthatod. A forgalmadat igen. QUARDS."
+}
