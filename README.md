@@ -6,8 +6,8 @@
 
 1. Klónozd a repót:
    ```bash
-   git clone https://github.com/kovacsbarnabas0823-arch/quards-studio.git
-   cd quards-studio
+   git clone https://github.com/kovacsbarnabas0823-arch/Quards_videok.git
+   cd Quards_videok
    ```
 2. Indítsd el 1 dupla kattintással: **`START_QUARDS_STUDIO.bat`**
    - Első indításkor automatikusan beállítja a hordozható `FFmpeg` MP4 motort (`.venv`), majd megnyitja a böngészőben:
